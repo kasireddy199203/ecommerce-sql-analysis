@@ -1,0 +1,2 @@
+--E-commerce SQL Analysis
+-- Database Schema will be added here.
